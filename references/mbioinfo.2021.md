@@ -36,12 +36,6 @@
 ----------
 ## 
 
-https://github.com/haruosuz/introBI/tree/main/2026-04
-バイオインフォマティクスのデータサイエンス / DATA SCIENCE FOR BIOINFORMATICS [DS2]
-
-https://github.com/haruosuz/DS4GD/tree/master/2026-04
-生命動態のデータサイエンス / DATA SCIENCE FOR GENOME DYNAMICS [DS2]
-
 ----------
 ## unclassified
 
