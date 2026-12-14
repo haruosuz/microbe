@@ -106,8 +106,10 @@ Ecotoxicol Environ Saf
 Metagenomic characterization of bacterial community and antibiotic resistance genes found in the mass transit system in Seoul, South Korea
 Robin B Guevarra 1, Juchan Hwang 1, Hyunjung Lee 1, Hyung Jun Kim 1, Yunmi Lee 1, David Danko 2, Krista A Ryon 3, Benjamin Grady Young 2, Christopher E Mason 4, Soojin Jang 5
 https://www.sciencedirect.com/science/article/pii/S0147651322010168?via%3Dihub
-
+|
 When we compared the diversity of microbial communities among different surface types, no significant differences (P-value>0.05) were observed, although the ground and the information board showed the highest and lowest microbial richness and diversity, respectively (Fig. 1B, Supplementary Table S2). These results indicate that neither the location type (indoor subway station vs. outdoor bus stop) nor the surface type has any direct influence on within-sample microbe diversity in the Seoul mass transit system.
+
+地面は floor ではなく ground と記載
 
 ### 2022-10-20
 https://pubmed.ncbi.nlm.nih.gov/36299999/
@@ -501,7 +503,7 @@ Environ Microbiome
 . 2023 Mar 30;18(1):23. doi: 10.1186/s40793-023-00467-z.
 Holobiont Urbanism: sampling urban beehives reveals cities' metagenomes
 Elizabeth Hénaff 1 2, Devora Najjar 3, Miguel Perez 3, Regina Flores 4, Christopher Woebken 5, Christopher E Mason 6 7 8, Kevin Slavin 3
-https://environmentalmicrobiome.biomedcentral.com/articles/10.1186/s40793-023-00467-z
+https://link.springer.com/article/10.1186/s40793-023-00467-z
 https://pmc.ncbi.nlm.nih.gov/articles/PMC10060141/
 
 2:57 AM · Mar 31, 2023
@@ -802,9 +804,9 @@ Passenger-surface microbiome interactions in the subway of Mexico City
 Daniela Vargas-Robles 1, Carolina Gonzalez-Cedillo 1 2, Apolinar M Hernandez 1, Luis D Alcaraz 2, Mariana Peimbert 1
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237272
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7437895/
-
+|
 Alpha diversity varied among different surface types (for Shannon, Observed OTUs, Chao1, and Simpson metrics, p < 0.02, Kruskal-Wallis; S1 Fig). The platform floor was the most diverse surface, while the stair handrail and pole were the least diverse ones (p < 0.010, Dunn test; S1 Fig). Microbial composition differed among surface types (p = 0.001, F = 1.99, PERMANOVA), with different variance dispersion (p = 0.018, F = 3.35, PERMADISP2; S1 Fig).
-
+|
 Data Availability
 The datasets supporting the conclusions of this article are available in the Sequence Read Archive (SRA) at the NCBI, with the BioProject ID PRJNA629455 and, sample accession numbers: SAMN13706337-425.
 
@@ -1929,11 +1931,14 @@ Comput Struct Biotechnol J
 Co-occurrence patterns of bacteria within microbiome of Moscow subway
 Natalia S Klimenko 1 2, Alexander V Tyakht 1 2, Stepan V Toshchakov 3, Margarita A Shevchenko 4, Aleksei A Korzhenkov 3, Ebrahim Afshinnekoo 5 6 7, Christopher E Mason 5 6 7 8, Dmitry G Alexeev 1 9 10 11
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7016200/
-https://www.sciencedirect.com/science/article/pii/S2001037019304106
-16S rRNA gene sequencing.
-
+|
+16S rRNA gene sequencing. The study was conducted as a part of The Metagenomics and Metadesign of the Subways and Urban Biomes (MetaSUB) project.
+|
 The study was conducted as a part of The Metagenomics and Metadesign of the Subways and Urban Biomes (MetaSUB) project.
+|
 Moscow subway (Russia) 
+|
+Analysis of associations between surface types and alpha-diversity revealed that the samples collected from the floor are characterised by higher diversity compared to other samples (Mann-Whitney test, FDR-adjusted p = 0.07, N = 40, Fig. 2). At the same time, samples collected from the information stands had lower diversity values (FDR-adjusted p = 0.03, N = 40, Fig. 2). This association was still significant using Faith's phylogenetic diversity metric (FDR-adjusted p < 0.05, Supplementary Fig. 2) but not Shannon diversity index (FDR-adjusted p > 0.1, Supplementary Fig. 2).
 
 ### 2019-02-28
 
